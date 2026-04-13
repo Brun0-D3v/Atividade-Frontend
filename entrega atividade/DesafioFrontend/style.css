@@ -1,0 +1,33 @@
+.BG {
+    background-color:  lightblue;
+    
+}
+.titulo{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    color: black;
+}
+.container{
+    display:flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 40px;
+    align-items: stretch;
+}
+.card{
+    width: 220px;
+    background: white;
+    justify-content: center;
+    padding: 40px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px black;
+    align-items: center;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif ;
+    
+}
+.card.clicked{
+    background-color: aqua;
+    transform: scale(0.98);
+
+}
